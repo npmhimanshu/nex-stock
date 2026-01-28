@@ -1,0 +1,43 @@
+|-- .gitignore
+|-- config
+    |-- db.php
+|-- database
+    |-- schema.sql
+|-- debug.php
+|-- index.php
+|-- middleware
+    |-- auth.php
+|-- partials
+    |-- config
+        |-- db.php
+    |-- footer.php
+    |-- header.php
+|-- public
+    |-- categories
+        |-- create.php
+        |-- edit.php
+        |-- index.php
+    |-- dashboard.php
+    |-- index.php
+    |-- items
+        |-- create.php
+        |-- edit.php
+        |-- index.php
+    |-- login.php
+    |-- logout.php
+    |-- register.php
+    |-- reports
+        |-- low-stock.php
+        |-- movements.php
+        |-- stock.php
+    |-- stock
+        |-- issue.php
+        |-- movements.php
+        |-- receive.php
+    |-- suppliers
+        |-- create.php
+        |-- edit.php
+        |-- index.php
+|-- README.md
+|-- utils
+    |-- helpers.php

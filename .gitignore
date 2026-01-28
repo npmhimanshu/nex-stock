@@ -1,0 +1,75 @@
+# Stock Mate - Git Ignore
+
+# Documentation (except README.md)
+*.md
+!README.md
+
+# Sensitive Configuration
+config/db.php
+partials/config/db.php
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+error_log
+debug.log
+
+# Cache & temporary files
+cache/
+temp/
+tmp/
+*.cache
+*.tmp
+
+# Backup files
+*.bak
+*.backup
+*.sql.gz
+backup/
+backups/
+
+# Uploads (if implementing file uploads)
+uploads/*
+!uploads/.gitkeep
+
+# Composer
+/vendor/
+composer.lock
+
+# Node modules (if using build tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Build artifacts
+dist/
+build/
+public/assets/compiled/
+
+# Test files
+tests/coverage/
+.phpunit.result.cache
+
+# Session files
+sessions/
+tmp/sessions/
