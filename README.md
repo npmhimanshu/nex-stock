@@ -47,7 +47,7 @@ A professional, modern inventory management system built with PHP and MySQL. Fea
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/shubhammauryainfo/nex-stock.git
+git clone https://github.com/npmhimanshu/nex-stock.git
 cd nex-stock
 ```
 
@@ -372,4 +372,4 @@ For issues and questions:
 
 ---
 
-**Built with ❤️ by Shubham Maurya**
+**Built with ❤️ by Himanshu Tiwari**
